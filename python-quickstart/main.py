@@ -5,11 +5,11 @@ from openai import OpenAI
 
 client = OpenAI(
     api_key=os.environ["API_ZENO_KEY"],
-    base_url=os.environ.get("API_ZENO_BASE_URL", "https://api.api-zeno.com/v1"),
+    base_url=os.environ.get("API_ZENO_BASE_URL", "https://api-zeno.com/v1"),
 )
 
 result = client.chat.completions.create(
-    model="gpt-4o-mini",
+    model="gpt-6.2-sol",
     messages=[{"role": "user", "content": "Hello api-zeno"}],
 )
 

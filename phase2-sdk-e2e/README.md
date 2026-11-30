@@ -10,12 +10,12 @@ API_ZENO_KEY=sk-... npm test
 Environment variables:
 
 ```bash
-API_ZENO_BASE_URL=http://127.0.0.1:8001/v1
-API_ZENO_PROXY_ORIGIN=http://127.0.0.1:8001
-API_ZENO_OPENAI_CHAT_MODEL=gpt-4o-mini
-API_ZENO_OPENAI_RESPONSES_MODEL=gpt-4o-mini
-API_ZENO_CLAUDE_MODEL=claude-sonnet-4-6
-API_ZENO_GEMINI_MODEL=gemini-2.0-flash
+API_ZENO_BASE_URL=https://api-zeno.com/v1
+API_ZENO_PROXY_ORIGIN=https://api-zeno.com
+API_ZENO_OPENAI_CHAT_MODEL=gpt-6.2-sol
+API_ZENO_OPENAI_RESPONSES_MODEL=gpt-6.2-sol
+API_ZENO_CLAUDE_MODEL=claude-sonnet-5-5
+API_ZENO_GEMINI_MODEL=gemini-4-argon
 ```
 
 Coverage:

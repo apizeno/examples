@@ -2,11 +2,11 @@ import OpenAI from "openai";
 
 const client = new OpenAI({
   apiKey: process.env.API_ZENO_KEY,
-  baseURL: process.env.API_ZENO_BASE_URL || "https://api.api-zeno.com/v1",
+  baseURL: process.env.API_ZENO_BASE_URL || "https://api-zeno.com/v1",
 });
 
 const result = await client.chat.completions.create({
-  model: "gpt-4o-mini",
+  model: "gpt-6.2-sol",
   messages: [{ role: "user", content: "Hello api-zeno" }],
 });
 

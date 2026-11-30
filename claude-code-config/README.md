@@ -1,10 +1,11 @@
 # Claude Code config
 
-Use api-zeno only in tools that support OpenAI-compatible custom endpoints.
+Configure Claude Code to use the api-zeno unified gateway:
 
 ```text
-Base URL: https://api.api-zeno.com/v1
+Base URL: https://api-zeno.com
 API Key:  your api-zeno key
+Model:    claude-sonnet-5-5 (or claude-opus-5-5, claude-fable-5-2)
 ```
 
-If a tool requires Anthropic-native API format, use the dedicated adapter endpoint only after it is enabled in api-zeno.
+For OpenAI-compatible tools, use `https://api-zeno.com/v1`.

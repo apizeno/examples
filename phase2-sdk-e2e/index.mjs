@@ -12,10 +12,10 @@ const proxyOrigin = trimTrailingSlash(
   process.env.API_ZENO_PROXY_ORIGIN || openAIBaseURL.replace(/\/v1$/, ""),
 );
 
-const chatModel = process.env.API_ZENO_OPENAI_CHAT_MODEL || "gpt-4o-mini";
+const chatModel = process.env.API_ZENO_OPENAI_CHAT_MODEL || "gpt-6.2-sol";
 const responsesModel = process.env.API_ZENO_OPENAI_RESPONSES_MODEL || chatModel;
-const claudeModel = process.env.API_ZENO_CLAUDE_MODEL || "claude-sonnet-4-6";
-const geminiModel = process.env.API_ZENO_GEMINI_MODEL || "gemini-2.0-flash";
+const claudeModel = process.env.API_ZENO_CLAUDE_MODEL || "claude-sonnet-5-5";
+const geminiModel = process.env.API_ZENO_GEMINI_MODEL || "gemini-4-argon";
 
 const openai = new OpenAI({
   apiKey,
