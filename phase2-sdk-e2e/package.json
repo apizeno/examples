@@ -1,0 +1,11 @@
+{
+  "name": "api-zeno-phase2-sdk-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node index.mjs"
+  },
+  "dependencies": {
+    "openai": "6.42.0"
+  }
+}
